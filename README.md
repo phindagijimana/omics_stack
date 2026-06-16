@@ -43,11 +43,19 @@ mkdocs serve
 
 ## Reading the handbook online
 
-Visit the rendered site at **`https://phindagijimana.github.io/omics_stack/`** once GitHub Pages is enabled.
+The rendered site is live at **[https://phindagijimana.github.io/omics_stack/](https://phindagijimana.github.io/omics_stack/)**.
 
 ## Status
 
 Early. Content is being ported and expanded chapter-by-chapter. Contributions, corrections, and additional case studies are welcome — open an issue or a PR.
+
+## Contact
+
+- **LinkedIn** — [Philbert Ndagijimana](https://www.linkedin.com/in/philbert-ndagijimana-319570188/)
+- **Email** — [phindagiji@gmail.com](mailto:phindagiji@gmail.com)
+- **GitHub** — [phindagijimana/omics_stack](https://github.com/phindagijimana/omics_stack)
+
+For corrections, additions, or case studies, GitHub Issues or a pull request is the fastest route. For collaborations, teaching, or speaking, email is best.
 
 ## License
 

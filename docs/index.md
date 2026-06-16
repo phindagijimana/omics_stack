@@ -149,6 +149,14 @@ mkdocs serve  # preview this site locally
 
 This is a community reference. Broader coverage — additional modalities, additional case studies, regional regulatory pathways — is welcome. See the [repo](https://github.com/phindagijimana/omics_stack) for how to file issues and open PRs.
 
+## Contact
+
+- :material-linkedin: **LinkedIn** — [Philbert Ndagijimana](https://www.linkedin.com/in/philbert-ndagijimana-319570188/)
+- :material-email: **Email** — [phindagiji@gmail.com](mailto:phindagiji@gmail.com)
+- :material-github: **GitHub** — [phindagijimana/omics_stack](https://github.com/phindagijimana/omics_stack)
+
+For corrections, additions, or case studies, GitHub Issues or a pull request is the fastest route. For collaborations, teaching, or speaking, email is best.
+
 ## License
 
 Content and code are released under the [MIT license](https://github.com/phindagijimana/omics_stack/blob/main/LICENSE).
