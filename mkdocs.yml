@@ -1,0 +1,173 @@
+site_name: OmicsStack
+site_description: OmicsStack — the open genomics and multi-omics handbook. Fundamentals, variant calling, transcriptomics, single-cell, proteomics, metabolomics, epigenomics, AI/ML, data engineering, and the landmark work that shaped the field.
+site_url: https://phindagijimana.github.io/omics_stack/
+repo_url: https://github.com/phindagijimana/omics_stack
+repo_name: phindagijimana/omics_stack
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: light green
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: light green
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - 1. Installing your environment: getting-started/install.md
+      - 2. Your first FASTQ: getting-started/first-fastq.md
+      - 3. Your first variant call: getting-started/first-variant.md
+      - 4. Your first figure: getting-started/first-figure.md
+  - Reading paths: paths/index.md
+  - Fundamentals:
+      - fundamentals/index.md
+      - Central dogma & molecular biology: fundamentals/biology.md
+      - The omics layers: fundamentals/omics-layers.md
+      - File formats: fundamentals/file-formats.md
+      - Reference genomes & coordinates: fundamentals/reference-genomes.md
+      - Sequencing technologies: fundamentals/sequencing.md
+      - Preprocessing overview: fundamentals/preprocessing.md
+  - Genomics:
+      - genomics/index.md
+      - Variant calling: genomics/variant-calling.md
+      - Structural & copy-number variants: genomics/structural-variants.md
+      - Variant annotation: genomics/annotation.md
+      - Variant interpretation (ACMG/AMP): genomics/interpretation.md
+      - GWAS & polygenic risk: genomics/gwas-prs.md
+      - Cancer genomics: genomics/cancer.md
+      - Rare disease & clinical genomics: genomics/rare-disease.md
+  - Transcriptomics:
+      - transcriptomics/index.md
+      - Bulk RNA-seq: transcriptomics/bulk-rnaseq.md
+      - Differential expression: transcriptomics/diff-expression.md
+      - Isoforms & alternative splicing: transcriptomics/isoforms.md
+      - Long-read transcriptomics: transcriptomics/long-read.md
+  - Single-cell:
+      - single-cell/index.md
+      - Single-cell RNA-seq: single-cell/scrnaseq.md
+      - Spatial transcriptomics: single-cell/spatial.md
+      - Single-cell ATAC & multimodal: single-cell/multiomics.md
+      - Cell-cell communication & trajectories: single-cell/trajectories.md
+  - Multi-omics:
+      - multi-omics/index.md
+      - Proteomics: multi-omics/proteomics.md
+      - Metabolomics: multi-omics/metabolomics.md
+      - Epigenomics: multi-omics/epigenomics.md
+      - Microbiomics: multi-omics/microbiomics.md
+      - Integration methods: multi-omics/integration.md
+      - Disease subtype discovery: multi-omics/subtype-discovery.md
+      - Biomarker discovery: multi-omics/biomarker-discovery.md
+  - AI / ML:
+      - ai/index.md
+      - Classical ML on tabular omics: ai/classical-ml.md
+      - Deep learning for sequences: ai/deep-learning.md
+      - Foundation models (DNA, protein, single-cell): ai/foundation-models.md
+      - Training mechanics: ai/training-mechanics.md
+      - Evaluation pitfalls: ai/evaluation.md
+      - Regulatory & clinical deployment: ai/regulatory.md
+  - Data engineering:
+      - data-engineering/index.md
+      - Workflow languages (Nextflow, Snakemake, WDL): data-engineering/workflows.md
+      - The pipeline mental model: data-engineering/pipelines.md
+      - Storage formats (parquet, zarr, anndata): data-engineering/storage.md
+      - Reliability & observability: data-engineering/reliability.md
+      - Performance & scale: data-engineering/scale.md
+  - Computing:
+      - computing/index.md
+      - Python + R scientific stack: computing/python-r-stack.md
+      - Containers (Docker, Apptainer): computing/containers.md
+      - HPC and Slurm: computing/hpc-slurm.md
+      - Cloud (AWS, GCP, Azure, Terra): computing/cloud.md
+      - GPUs for omics: computing/gpus.md
+      - Reproducibility checklist: computing/reproducibility.md
+  - Landmark work:
+      - landmark/index.md
+      - Foundational papers: landmark/papers.md
+      - Reference datasets: landmark/datasets.md
+      - Major pipelines: landmark/pipelines.md
+      - Variant & gene databases: landmark/databases.md
+      - Consortia & atlases: landmark/consortia.md
+  - Tutorials:
+      - tutorials/index.md
+      - End-to-end variant calling: tutorials/variant-calling-walkthrough.md
+      - Bulk RNA-seq differential expression: tutorials/rnaseq-de.md
+      - Single-cell clustering & annotation: tutorials/scrnaseq.md
+      - Multi-omics integration: tutorials/multi-omics-integration.md
+      - Capstone — FASTQ to clinical report: tutorials/capstone.md
+  - Tools:
+      - tools/index.md
+  - Glossary: glossary.md
+  - Further reading: further-reading.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/phindagijimana/omics_stack
+  generator: false
